@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-pack="aurora">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendar — Desktop calendar &amp; scheduling app</title>
+<meta name="description" content="A cross-platform desktop calendar &amp; scheduling app with a clean, intuitive interface for daily notes, mood tracking, and class schedules.">
+<meta property="og:title" content="Calendar — Desktop calendar &amp; scheduling app">
+<meta property="og:description" content="A cross-platform desktop calendar &amp; scheduling app with a clean, intuitive interface for daily notes, mood tracking, and class schedules.">
+<meta property="og:url" content="https://akiromusic.github.io/Calendar/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=IBM+Plex+Mono:wght@400;600&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/palette.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="aurora-bg"></div>
+<div class="aurora-sweep"></div>
+<div class="star-field"></div>
+<div class="noise-overlay"></div>
+
+<header class="site-nav material-frosted">
+  <a class="brand" href="#"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Calendar</a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#details">Details</a>
+    <a href="https://github.com/AkiroMusic/Calendar" class="nav-keep">GitHub ↗</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-card panel-contrast material-film flow-nebula spring-in">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Desktop App · Electron + React</div>
+      <h1>Calendar</h1>
+      <p class="tagline">A cross-platform desktop calendar &amp; scheduling app with a clean, intuitive interface for daily notes, mood tracking, and class schedules.</p>
+      <div class="badge-row"><span class="badge">License <b>CC-BY-NC-4.0</b></span><span class="badge">Platform <b>Windows · macOS · Linux</b></span><span class="badge">Version <b>v1.1.1</b></span><span class="badge">Tech <b>Electron · React 19 · TypeScript</b></span></div>
+      <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/AkiroMusic/Calendar/releases/latest">Download latest</a>
+          <a class="btn btn-ghost" href="https://github.com/AkiroMusic/Calendar">Source code</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Features</div>
+      <h2>What it does</h2>
+      <p class="sub">Calendar is built with Electron and React: manage teachers and courses with color-coded labels, record structured schedule entries, and track daily moods with emoji stickers — all laid out in a clear monthly view. Storage is fully local and protected by PIN code and TOTP authentication, the interface ships in Simplified Chinese and English, and data import/export covers everything including schedule config. Enhanced and maintained by Akiro.</p>
+    </div>
+    <div class="feature-grid">
+          <article class="feature-card material-liquid double-bezel spring-in wide" style="animation-delay:80ms"><div class="f-icon">🎯</div><h3>Clean design</h3><p>Minimalist interface focused on content.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:140ms"><div class="f-icon">📚</div><h3>Schedule management</h3><p>Teacher management (name + color), course management, and structured entries, with a teacher filter in settings.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:200ms"><div class="f-icon">🎨</div><h3>Color labels</h3><p>Color-coded course tags by teacher in calendar cells; colors match the teacher color settings.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:260ms"><div class="f-icon">🎭</div><h3>Mood stickers</h3><p>Rich emoji to record daily moods — multiple stickers can be added to a day.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:320ms"><div class="f-icon">📊</div><h3>Monthly view &amp; plans</h3><p>Clear monthly layout for a full overview, plus up to 3 monthly goal plans at the top of the calendar.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:380ms"><div class="f-icon">🔐</div><h3>Privacy protection</h3><p>PIN code and TOTP authentication; fully local storage keeps data private.</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:440ms"><div class="f-icon">🌍</div><h3>Multi-language &amp; search</h3><p>Simplified Chinese &amp; English interface, with full-text search across all entries (Ctrl+F / ⌘F).</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:500ms"><div class="f-icon">📦</div><h3>Data import/export</h3><p>Full data migration, including schedule config.</p></article>
+    </div>
+  </section>
+
+  
+
+  <section class="block" id="details">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Details</div>
+      <h2>Tech stack</h2>
+    </div>
+    <div class="detail-card material-liquid double-bezel"><table class="detail-table"><thead><tr><th>Technology</th><th>Version</th><th>Purpose</th></tr></thead><tbody><tr><td>React</td><td>19.2.0</td><td>UI Framework</td></tr><tr><td>TypeScript</td><td>5.8.2</td><td>Type Safety</td></tr><tr><td>Electron</td><td>39.2.3</td><td>Desktop Framework</td></tr><tr><td>Vite</td><td>6.4.1</td><td>Build Tool</td></tr><tr><td>Tailwind CSS</td><td>4.1.8</td><td>Styling</td></tr><tr><td>date-fns</td><td>4.1.0</td><td>Date Handling</td></tr><tr><td>lunar-javascript</td><td>1.7.7</td><td>Lunar Calendar</td></tr><tr><td>Lucide React</td><td>0.554.0</td><td>Icon Library</td></tr></tbody></table></div>
+  </section>
+
+  <section class="block" id="quick-start">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Quick Start</div>
+      <h2>Get started</h2>
+    </div>
+    <div class="qs-grid">
+      <div class="qs-steps material-liquid double-bezel spring-in">
+        <ol><li><b>Download</b> v1.1.1 from GitHub Releases — NSIS installer or portable exe for Windows, dmg or zip for macOS.</li><li>Open <b>Settings ⚙️ → Schedule Settings</b>, then add teachers and courses.</li><li>Click any date cell, pick a teacher and course, and add your entries.</li><li>Enable <b>PIN + TOTP</b> security, or export a full backup including schedule config.</li></ol>
+      </div>
+      <div class="code-card panel-contrast spring-in" style="animation-delay:80ms">
+        <div class="code-title"><span class="dot"></span>shell — build from source</div>
+        <pre>npm install
+npm run dev
+
+# build for all platforms
+npm run electron:build</pre>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <div class="hairline"></div>
+
+  <section class="block i18n-cn" id="中文" lang="zh-CN">
+    <div class="block-head">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>桌面应用 · Electron + React</div>
+      <h2>项目简介</h2>
+      <p class="sub">Calendar 基于 Electron 与 React 构建：管理教师与课程并配以彩色标签、记录结构化排课条目、用表情贴纸记录每日心情——全部呈现在清晰的月历视图中。数据完全本地化存储，并由 PIN 码与 TOTP 双重认证保护；界面提供简体中文与英文双语；数据导入/导出涵盖包括排课配置在内的完整数据。由 Akiro 增强与维护。</p>
+    </div>
+    <div class="feature-grid">
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:80ms"><div class="f-icon">🎯</div><h3>简洁设计</h3><p>极简界面，专注于内容本身。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:140ms"><div class="f-icon">📚</div><h3>排课管理</h3><p>教师管理（姓名 + 颜色）、课程管理与结构化条目，并可在设置中按教师筛选日历。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:200ms"><div class="f-icon">🎨</div><h3>彩色标签</h3><p>日历格内按教师颜色显示彩色课程标签，颜色与教师颜色设置一致。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:260ms"><div class="f-icon">🎭</div><h3>心情贴纸</h3><p>丰富的表情符号记录每日心情，一天可添加多个贴纸。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:320ms"><div class="f-icon">📊</div><h3>月历视图与月度计划</h3><p>清晰的月度布局，一览全局；日历顶部最多可记录 3 条月度目标计划。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:380ms"><div class="f-icon">🔐</div><h3>隐私保护</h3><p>PIN 码与 TOTP 双重认证；完全本地化存储，隐私安全。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:440ms"><div class="f-icon">🌍</div><h3>多语言与搜索</h3><p>简体中文与英文界面，支持全部条目的全文搜索（Ctrl+F / ⌘F）。</p></article>
+          <article class="feature-card material-liquid double-bezel spring-in" style="animation-delay:500ms"><div class="f-icon">📦</div><h3>数据导入/导出</h3><p>完整数据迁移，包含排课配置。</p></article>
+    </div>
+    <div class="block-head" style="margin-top:var(--space-8)">
+      <div class="eyebrow"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>明细</div>
+      <h2>技术栈</h2>
+    </div>
+    <div class="detail-card material-liquid double-bezel"><table class="detail-table"><thead><tr><th>技术</th><th>版本</th><th>用途</th></tr></thead><tbody><tr><td>React</td><td>19.2.0</td><td>UI 框架</td></tr><tr><td>TypeScript</td><td>5.8.2</td><td>类型安全</td></tr><tr><td>Electron</td><td>39.2.3</td><td>桌面框架</td></tr><tr><td>Vite</td><td>6.4.1</td><td>构建工具</td></tr><tr><td>Tailwind CSS</td><td>4.1.8</td><td>样式</td></tr><tr><td>date-fns</td><td>4.1.0</td><td>日期处理</td></tr><tr><td>lunar-javascript</td><td>1.7.7</td><td>农历</td></tr><tr><td>Lucide React</td><td>0.554.0</td><td>图标库</td></tr></tbody></table></div>
+    <div class="qs-grid" style="margin-top:var(--space-8)">
+      <div class="qs-steps material-liquid double-bezel spring-in">
+        <ol><li><b>下载</b>v1.1.1（GitHub Releases）——Windows 提供 NSIS 安装包或便携版 exe，macOS 提供 dmg 或 zip。</li><li>打开<b>设置 ⚙️ → 排课设置</b>，添加教师与课程。</li><li>点击任意日期单元格，选择教师和课程，录入排课条目。</li><li>启用 <b>PIN + TOTP</b> 安全验证，或导出包含排课配置的完整备份。</li></ol>
+      </div>
+      <div class="code-card panel-contrast spring-in" style="animation-delay:80ms">
+        <div class="code-title"><span class="dot"></span>shell — build from source</div>
+        <pre>npm install
+npm run dev
+
+# build for all platforms
+npm run electron:build</pre>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <footer class="site-footer">
+    <div class="footer-row material-liquid">
+      <div>
+        <a class="brand" href="#"><span class="star"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.9 6.5 4.6 10.2 12 12-7.4 1.8-11.1 5.5-12 12-.9-6.5-4.6-10.2-12-12C7.4 10.2 11.1 6.5 12 0z"/></svg></span>Calendar</a>
+        <p class="footer-meta" style="margin-top:var(--space-3);max-width:340px">A cross-platform desktop calendar &amp; scheduling app with a clean, intuitive interface for daily notes, mood tracking, and class schedules.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/AkiroMusic/Calendar">Source code ↗</a>
+        <a href="https://github.com/AkiroMusic/Calendar/releases/latest">Releases ↗</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://akiromusic.com/">akiromusic.com ↗</a>
+        <a href="https://github.com/AkiroMusic">GitHub Profile ↗</a>
+        <a href="https://akiromusic.github.io/AkiroMusic/">All project sites ↗</a>
+      </div>
+    </div>
+    <p class="footer-meta">© 2026 Akiro · CC-BY-NC-4.0 licensed. Built with the Aurora Glass design system.</p>
+  </footer>
+
+</main>
+</body>
+</html>
