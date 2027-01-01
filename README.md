@@ -10,7 +10,7 @@
 
 [![Website](https://img.shields.io/badge/site-akiromusic.github.io-6D82FF)](https://akiromusic.github.io/Calendar/)
 [![Version](https://img.shields.io/badge/version-1.1.1-blue.svg)]()
-[![License](https://img.shields.io/badge/license-CC--BY--NC--4.0-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
 
 [📥 Download](#-installation) • [✨ Features](#-features) • [🚀 Usage](#-usage) • [🛠️ Development](#-development) • [📝 Changelog](CHANGELOG.md)
@@ -176,13 +176,13 @@ See [CHANGELOG.md](CHANGELOG.md) for the full release history.
 
 ## 📄 License
 
-This project is licensed under [CC-BY-NC-4.0](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
 
 | | |
 |-|-|
-| ✅ **You may** | Share and adapt |
-| 📝 **Attribution** | Must credit Akiro |
-| 🚫 **NonCommercial** | Not for commercial purposes |
+| ✅ **You may** | Use, copy, modify, merge, publish, distribute, sublicense, sell |
+| 📝 **Attribution** | Keep the copyright notice and license text |
+| 🚫 **No warranty** | Provided "as is", without liability |
 
 ---
 
@@ -207,7 +207,7 @@ This project is licensed under [CC-BY-NC-4.0](LICENSE).
 **一款跨平台桌面日历与排课应用**
 
 [![Version](https://img.shields.io/badge/version-1.1.1-blue.svg)]()
-[![License](https://img.shields.io/badge/license-CC--BY--NC--4.0-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
 
 [📥 下载](#-安装) • [✨ 功能](#-功能) • [🚀 使用](#-使用) • [🛠️ 开发](#-开发) • [📝 更新日志](CHANGELOG.md)
@@ -373,13 +373,13 @@ npm run electron:build:linux
 
 ## 📄 许可证
 
-本项目基于 [CC-BY-NC-4.0](LICENSE) 许可证发布。
+本项目基于 [MIT 许可证](LICENSE) 发布。
 
 | | |
 |-|-|
-| ✅ **允许** | 共享与改编 |
-| 📝 **署名** | 必须注明 Akiro |
-| 🚫 **非商业** | 禁止用于商业用途 |
+| ✅ **允许** | 使用、复制、修改、合并、发布、分发、再许可、销售 |
+| 📝 **署名** | 保留版权声明与许可文本 |
+| 🚫 **免责** | 按「现状」提供，不承担任何责任 |
 
 ---
 
